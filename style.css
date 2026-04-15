@@ -1,0 +1,330 @@
+
+
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Nunito:wght@400;600;700;800&display=swap');
+
+:root {
+    --white:        #ffffff;
+    --off-white:    #f5f5f5;
+    --light-gray:   #e0e0e0;
+    --gray:         #bdbdbd;
+    --dark-gray:    #616161;
+    --darker-gray:  #424242;
+    --black-gray:   #212121;
+
+    --text-main:    #ffffff;
+    --text-muted:   #bdbdbd;
+
+    --card-bg:      rgba(255,255,255,0.05);
+    --shadow:       0 8px 32px rgba(0,0,0,0.3);
+}
+
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Nunito', sans-serif;
+    background: var(--black-gray);
+    color: var(--text-main);
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+/* ---------------- NAVIGATION ---------------- */
+
+nav {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 2.5rem;
+    height: 70px;
+    background: var(--darker-gray);
+    border-bottom: 3px solid var(--white);
+}
+
+.nav-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+}
+
+.logo-circle {
+    width: 46px;
+    height: 46px;
+    border-radius: 50%;
+    background: var(--gray);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 1.3rem;
+    color: var(--black-gray);
+    border: 2px solid var(--white);
+}
+
+.school-name {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 1.25rem;
+    letter-spacing: 2px;
+    color: var(--white);
+}
+
+.school-tag {
+    font-size: 0.65rem;
+    color: var(--text-muted);
+    text-transform: uppercase;
+}
+
+.nav-links {
+    display: flex;
+    gap: 0.5rem;
+    list-style: none;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--gray);
+    font-weight: 700;
+    font-size: 0.85rem;
+    padding: 8px 16px;
+    border-radius: 4px;
+    transition: 0.2s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    background: var(--gray);
+    color: var(--black-gray);
+}
+
+/* ---------------- HERO ---------------- */
+
+.hero {
+    min-height: 88vh;
+    display: flex;
+    align-items: center;
+    padding: 4rem 6vw;
+}
+
+.hero h1 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: clamp(3rem, 8vw, 6rem);
+    letter-spacing: 3px;
+    margin-bottom: 1.5rem;
+}
+
+.hero p {
+    color: var(--text-muted);
+    margin-bottom: 2rem;
+}
+
+/* ---------------- BUTTONS ---------------- */
+
+.btn {
+    padding: 12px 26px;
+    border-radius: 6px;
+    font-weight: 800;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn-primary {
+    background: var(--white);
+    color: var(--black-gray);
+}
+
+.btn-primary:hover {
+    background: var(--light-gray);
+}
+
+.btn-outline {
+    background: transparent;
+    border: 2px solid var(--white);
+    color: var(--white);
+}
+
+.btn-outline:hover {
+    background: var(--white);
+    color: var(--black-gray);
+}
+
+/* ---------------- SECTIONS ---------------- */
+
+.section {
+    padding: 5rem 6vw;
+}
+
+.section-title {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 3rem;
+    margin-bottom: 0.5rem;
+}
+
+.section-sub {
+    color: var(--text-muted);
+    margin-bottom: 2rem;
+}
+
+.section-divider {
+    width: 80px;
+    height: 4px;
+    background: linear-gradient(90deg, var(--white), var(--gray));
+    margin-bottom: 1.5rem;
+}
+
+/* ---------------- CARDS ---------------- */
+
+.grid-3 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+}
+
+.card {
+    background: var(--card-bg);
+    border: 1px solid var(--gray);
+    border-radius: 14px;
+    padding: 2rem;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--shadow);
+}
+
+.card h3 {
+    margin-bottom: 0.5rem;
+}
+
+.card p {
+    color: var(--text-muted);
+}
+
+/* ---------------- FORMS ---------------- */
+
+.form-box {
+    background: rgba(0,0,0,0.6);
+    padding: 3rem;
+    border-radius: 18px;
+    max-width: 500px;
+    margin: auto;
+    border: 1px solid var(--gray);
+}
+
+.form-group {
+    margin-bottom: 1.2rem;
+}
+
+.form-group label {
+    font-size: 0.8rem;
+    color: var(--gray);
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 10px 14px;
+    background: var(--darker-gray);
+    border: 1px solid var(--gray);
+    border-radius: 6px;
+    color: var(--white);
+}
+
+.form-group input:focus {
+    border-color: var(--white);
+}
+
+/* ---------------- TABLE ---------------- */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.85rem;
+}
+
+thead {
+    background: var(--darker-gray);
+}
+
+thead th {
+    padding: 12px;
+    color: var(--gray);
+    text-transform: uppercase;
+}
+
+tbody td {
+    padding: 12px;
+    border-bottom: 1px solid var(--dark-gray);
+}
+
+tbody tr:hover {
+    background: rgba(255,255,255,0.05);
+}
+
+/* ---------------- DASHBOARD ---------------- */
+
+.dashboard-layout {
+    display: grid;
+    grid-template-columns: 260px 1fr;
+    min-height: calc(100vh - 70px);
+}
+
+.sidebar {
+    background: var(--darker-gray);
+    padding: 2rem 0;
+}
+
+.sidebar-menu a {
+    display: block;
+    padding: 12px 2rem;
+    color: var(--gray);
+    text-decoration: none;
+    transition: 0.2s;
+}
+
+.sidebar-menu a:hover,
+.sidebar-menu a.active {
+    background: var(--gray);
+    color: var(--black-gray);
+}
+
+.main-content {
+    padding: 2rem;
+}
+
+/* ---------------- FOOTER ---------------- */
+
+footer {
+    background: var(--darker-gray);
+    border-top: 2px solid var(--white);
+    padding: 2rem 6vw;
+    text-align: center;
+}
+
+footer p {
+    color: var(--text-muted);
+}
+
+/* ---------------- RESPONSIVE ---------------- */
+
+@media (max-width: 900px) {
+    .dashboard-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .sidebar {
+        display: none;
+    }
+}
